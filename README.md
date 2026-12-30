@@ -23,15 +23,15 @@ The interface uses a charcoal and warm-gold visual identity, editorial typograph
 
 ## Tech stack
 
-| Technology | Purpose |
-|---|---|
-| React 18 | Component-based user interface |
-| TypeScript | Static typing for data and components |
-| Vite | Development server and production build |
-| React Router | Client-side navigation |
-| CSS | Responsive styling and dark theme |
-| Lucide React | Interface icons |
-| localStorage | Persisting favourite property IDs |
+| Technology   | Purpose                                 |
+| ------------ | --------------------------------------- |
+| React 18     | Component-based user interface          |
+| TypeScript   | Static typing for data and components   |
+| Vite         | Development server and production build |
+| React Router | Client-side navigation                  |
+| CSS          | Responsive styling and dark theme       |
+| Lucide React | Interface icons                         |
+| localStorage | Persisting favourite property IDs       |
 
 ## Getting started
 
@@ -115,15 +115,15 @@ estatehub/
 
 ## Routes
 
-| Route | Description |
-|---|---|
-| `/` | Home page |
-| `/properties` | Property catalogue and filters |
-| `/properties/:id` | Property details |
-| `/favorites` | Saved properties |
-| `/about` | About EstateHub |
-| `/contact` | Contact form |
-| `*` | Not-found page |
+| Route             | Description                    |
+| ----------------- | ------------------------------ |
+| `/`               | Home page                      |
+| `/properties`     | Property catalogue and filters |
+| `/properties/:id` | Property details               |
+| `/favorites`      | Saved properties               |
+| `/about`          | About EstateHub                |
+| `/contact`        | Contact form                   |
+| `*`               | Not-found page                 |
 
 The catalogue accepts optional query parameters such as `/properties?q=New%20Cairo` and `/properties?type=Villa`.
 
